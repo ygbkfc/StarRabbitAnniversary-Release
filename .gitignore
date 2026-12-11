@@ -1,0 +1,4 @@
+# Release artifacts are attached to GitHub Releases, not committed to git.
+*.apk
+*.aab
+.DS_Store
